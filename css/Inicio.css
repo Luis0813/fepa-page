@@ -1,0 +1,76 @@
+.hero-card {
+    background-image:
+        linear-gradient(rgba(15, 15, 18, 0.72), rgba(15, 15, 18, 0.72)),
+        url("../img/Fachada.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid var(--color-negro-borde);
+    border-top: 3px solid var(--color-naranja-primario);
+    border-radius: 6px;
+    padding: 7rem 5rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-card .hero-buttons {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 2.2rem;
+    color: var(--color-naranja-primario);
+    margin-bottom: 1rem;
+}
+
+.hero-description {
+    color: var(--color-gris-texto);
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 1.8rem auto;
+}
+
+.features-section .section-title {
+    background: linear-gradient(145deg, var(--color-negro-superficie), var(--color-negro-tarjeta));
+    border: 1px solid var(--color-negro-borde);
+    border-top: 3px solid var(--color-naranja-primario);
+    border-radius: var(--radio-borde);
+    padding: 1rem 2rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.feature-card {
+    background-color: var(--color-negro-tarjeta);
+    border: 1px solid var(--color-negro-borde);
+    border-radius: var(--radio-borde);
+    padding: 1.5rem;
+    text-align: center;
+    transition: var(--transicion);
+}
+
+.feature-card:hover {
+    border-color: var(--color-naranja-primario);
+    transform: translateY(-3px);
+}
+
+.feature-title {
+    font-size: 1.2rem;
+    color: var(--color-naranja-primario);
+    margin-bottom: 0.5rem;
+}
+
+.feature-text {
+    color: var(--color-gris-texto);
+    font-size: 0.95rem;
+}
